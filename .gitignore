@@ -50,3 +50,14 @@ data/feedback_clips/
 # Frontend production build artifacts (scripts/build_frontend.py, snapshot-time)
 scripts/.esbuild/
 web/vendor/
+
+# AI agent / editor files — keep local, never push
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.claude/
+.cursor/
+.codex/
+.windsurf/
+.aider*
+.github/copilot-instructions.md
